@@ -31,7 +31,7 @@ Project Structure
 
 first-day-of-week-analysis/
 │
-├── data/
+├── Data/
 │   └── CSV datasets
 │
 ├── images/
@@ -89,7 +89,8 @@ How to Run the Project
 
 1. Clone this repository:
 
-git clone YOUR_REPOSITORY_URL
+git clone https://github.com/hassankira/first-day-of-week.git
+cd first-day-of-week
 
 2. Navigate to the project directory:
 
